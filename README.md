@@ -2,6 +2,10 @@
 
 A lightweight local resource monitoring dashboard built with Python, Streamlit and psutil.
 
+## Screenshot
+
+![System Monitor Dashboard](system-monitor-preview.png)
+
 ## Features
 
 - Live CPU, RAM and disk usage
